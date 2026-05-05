@@ -1,0 +1,48 @@
+
+.market-section-outer{
+      height: 85vh;
+    width: 92%;
+    /* background-color: brown; */
+       background-image: url('../../assets/shop.hero.png');
+     /* background-size: contain;     image covers full area */
+     background-size: 100% 100%;
+  background-position:center ; /* centers the image */
+  background-repeat: no-repeat;
+  
+    margin-top: 1rem;
+    border-radius: 20px;
+      display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+} 
+.about-section{
+    height: 25vh;
+    width:55vw;
+    /* background-color: rgba(222, 222, 222, 0.885); */
+     /* background: rgba(255, 255, 255, 0.08); /* transparent white */
+  /* backdrop-filter: blur(6px);            /* main glass effect */
+  /* -webkit-backdrop-filter: blur(6px);  */
+    /* border: 1px solid rgba(255, 255, 255, 0.3); */ 
+    border-radius: 10px;
+    /* border-radius: 12px; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 1rem;
+
+} 
+.about-section-heading{
+    
+  font-size: 3rem;
+        font-weight: bold;
+        font-family: 'Montserrat', sans-serif;
+        text-align: center;
+        color: white;
+}
+.about-section-tagline{
+    font-size: 1rem;
+    text-align: center;
+    color: white;
+}

@@ -1,0 +1,55 @@
+.market-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  height: 100%; /* Makes all cards in a row the same height */
+  gap: 0.2rem;
+
+}
+
+.market-card-image {
+  height: 200px; /* Fixed height is CRITICAL to keep boxes equal */
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  flex-shrink: 0;
+}
+
+.market-card-title{
+   margin-left: 0.7rem;
+   /* margin-top: 0.3rem; */
+   font-size: 1.5rem;
+   font-weight: 600;
+  font-family: 'Montserrat', sans-serif;
+  color: #555;
+}
+
+.market-card-subtitle {
+  /* padding: 10px 15px; */
+   margin-left: 0.7rem;
+  flex-grow: 1; /* Pushes the button to the bottom */
+  font-size: 14px;
+  color: #555;
+}
+
+.market-card-price {
+  /* padding: 0 15px 10px; */
+   margin-left: 0.7rem;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.btn-card {
+  margin: 0 15px 15px;
+  padding: 12px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}

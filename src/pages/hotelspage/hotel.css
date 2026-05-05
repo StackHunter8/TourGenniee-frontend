@@ -1,0 +1,65 @@
+.hotel-page {
+  width: 90vw;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hotel-title {
+  font-size: 2rem;
+  margin: 1rem 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* 🔥 THIS IS THE KEY CHANGE */
+.hotels {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* ✅ ONLY 3 CARDS */
+  gap: 20px;
+  width: 85vw;
+}
+
+/* Card */
+.hotel-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Image */
+.hotel-image {
+  width: 100%;
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Text */
+.hotel-card h3 {
+  margin: 10px;
+}
+
+.hotel-card p {
+  margin: 0 10px 5px;
+  font-size: 14px;
+}
+
+.price {
+  color: #19b319;
+  font-weight: bold;
+}
+
+/* Button */
+.btn-card {
+  margin: 10px;
+  padding: 8px;
+  background: #19b319;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}

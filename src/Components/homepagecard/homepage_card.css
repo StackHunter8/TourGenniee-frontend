@@ -1,0 +1,29 @@
+.homepage-card{
+    /* width: 28vw; */
+    /* height: 23vh; */
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    border-radius: 20px;
+    border: 2px solid var(--primary-color);
+    padding: 1rem;
+    
+
+}
+.homepage-card-icon{
+    font-size: 2rem;
+    color: var(--primary-color);
+    /* background-color: aqua; */
+    
+}
+.homepage-card-title{
+    margin-top: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+.homepage-card-subTitle{
+     font-size: 1rem;
+    font-weight: 400;
+    color: var(--primary-color);
+}

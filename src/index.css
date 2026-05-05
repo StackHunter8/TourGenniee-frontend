@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+
+.plus-jakarta-sans{
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+:root {
+  --primary-color:#19b319;
+  --hover-text:#f3fbf3;
+  --text-color:#465365;
+  --hero-div:#a6a6a6;
+  --button-color:#dfefdf;
+  
+}
+  
+body {
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  font-family: "Plus Jakarta Sans","Poppins", sans-serif;
+   overflow-x: hidden;
+   background-color: #e2e2e259;
+}
+
+
+

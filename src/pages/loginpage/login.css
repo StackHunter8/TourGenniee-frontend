@@ -1,0 +1,151 @@
+.Login-Section {
+  height: 100vh;
+  width: 100vw;
+  background-image: url("src/assets/Gemini_Generated_Image_xwgy1exwgy1exwgy.png");
+  background-size: cover; /* image covers full area */
+  background-position: center; /* centers the image */
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Login-Container {
+  /* /* height: 70%; */
+   width: 25%; 
+  padding: 0.7rem;
+ 
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+
+  
+
+    background: rgba(255, 255, 255, 0.025); /* transparent white */
+  backdrop-filter: blur(6px);            /* main glass effect */
+  -webkit-backdrop-filter: blur(6px); 
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  /* padding: 0 0.4rem; */
+  /* padding-right: 0.8rem; */
+}
+
+.Section-one{
+    height: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  
+    /* background-color: red; */
+
+}
+.logo-img {
+  height: 10vh;
+  width: 90%;
+  background-image: url("src/assets/tour_gennie_logo.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.login-tagline{
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: rgba(240, 255, 255, 0.885);
+    font-family: 'Montserrat', sans-serif;
+
+}
+.section-two{
+  width: 100%;
+  /* margin-top: 5%; */
+  /* gap: 1rem; */
+  margin-top: 1rem;
+  
+  
+}
+.form{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  border-bottom: 1px solid rgba(160, 152, 152, 0.892);
+}
+.form-title{
+  font-family: 'Montserrat',sans-serif;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #43f243e8;
+  text-align: center;
+  margin-bottom: 0.7rem;
+}
+.login-field-title{
+  color: azure;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: 'Montserrat', sans-serif;
+
+}
+.inputs{
+  width: 100%;
+  padding: 0.3rem 0.6rem;
+  border-radius: 8px;
+  font-size: 1rem;
+
+  border: 1px solid rgba(152, 148, 148, 0.803);
+  background-color: transparent;
+  color: white;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+
+   font-family: 'Montserrat', sans-serif;
+
+  
+}
+.inputs:focus{
+  border: 1.5px solid rgba(0, 0, 0, 0.433);
+  outline: none;
+}
+.inputs::placeholder{
+  color: rgba(194, 191, 191, 0.836);
+ 
+}
+.form-input-submit-button{
+  height: 2.6rem;
+  width: 100%;
+  background-color:  #0f930f9c;
+  color: azure;
+  padding: 0.3rem;
+  font-size: 1rem;
+  font-weight: 500;
+   font-family: 'Montserrat', sans-serif;
+   text-align: center; 
+  display: block;
+   margin: auto;
+    margin-top: 0.6rem; 
+   margin-bottom: 1rem; 
+   border-radius: 10px; 
+  border: 2px solid  transparent;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+   
+
+  
+}
+.form-input-submit-button:hover{
+  background-color: #0f930fe8;
+  border: 1px solid  #0f930fe8 ;
+  
+  box-shadow: 0 0 8px rgba(25,179,25,0.7);
+
+}
+
+.login-redirect{
+
+  border-top: 1px solid rgba(160, 152, 152, 0.892);
+  margin-top: 0.7rem;
+  color: azure;
+  font-size: 1rem;
+  font-weight: 400;
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+  padding-top: 1rem;
+}

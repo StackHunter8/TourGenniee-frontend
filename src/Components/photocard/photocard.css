@@ -1,0 +1,25 @@
+.photo-card{
+  /* /* height: 15rem; */
+  width: 100%; 
+  /* background-color: aquamarine; */
+  /* border-radius: 50%; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  
+}
+.photo-card-img{
+    border-radius: 50%;
+    height: 15rem;
+    width: 80%;
+}
+.photo-card-name{
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 0.2rem;
+    text-align: center;
+}
+.photo-card-designation{
+    margin-top: 0;
+}

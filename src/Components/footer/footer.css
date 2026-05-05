@@ -1,0 +1,43 @@
+.footer{
+    width: 90vw;
+    /* background-color: brown; */
+    margin: 0 auto;
+    margin-top: 3rem;  
+    display: flex;
+    justify-content:space-evenly;
+    align-items: start;
+    gap: 6rem;
+    padding: 1rem;
+    border-top:1px solid #d9efd9;
+    border-bottom: 1px solid #d9efd9;
+}
+.section{
+    gap: 1rem;
+    
+}
+.section-title{
+    font-weight: bold;
+    color: black;
+    font-size: 1rem;
+}
+
+.section-subtitle{
+    font-size: 0.8rem;
+    color: var(--text-color);
+    margin-top: 0.2rem;
+}
+.social-logos{
+    display: flex;
+    gap: 0.3rem;
+    padding-top: 0.5rem;
+}
+.icon{
+    font-size: 1.5rem;
+}
+.copyright{
+    text-align: center;
+    color: var(--text-color);
+    font-size: 0.7rem;
+    margin-top: 0.2rem;
+
+}
